@@ -2,6 +2,14 @@
 
 O SteakUp é uma aplicação para organizar a rotina de uma academia, reunindo cadastros, planos, treinos e acompanhamento de pagamentos. O sistema oferece áreas próprias para administrador, personal trainer e aluno, de acordo com o perfil da conta autenticada.
 
+## Integrantes da equipe
+
+- Francisco Deivid da Silva
+- Jose Matheus Gomes Silva
+- Yuri Nascimento de Souza
+- Guilherme Alexandre Cavalcante de Abrantes
+- Pedro Daniel da Silva Paiva
+
 ## Tecnologias utilizadas
 
 | Tecnologia | Papel no projeto |
